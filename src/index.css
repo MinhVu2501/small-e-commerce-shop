@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* App-wide base styles using Tailwind utility classes will be applied via className. */
+img { max-width: 100%; height: auto; }
+
+/* Page layout helpers */
+body { @apply bg-white text-gray-900; }
+main { @apply bg-white; }
